@@ -9,7 +9,6 @@ I'm currently learning and building projects with React Native, React, Java, Spr
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=githubpages&logoColor=white)](https://jawadkhan26661-hash.github.io/jawad-portfolio/)
 
 # Tech Stack:
-- HTML5
 - C
 - C++
 - JAVA
@@ -22,7 +21,6 @@ I'm currently learning and building projects with React Native, React, Java, Spr
 - MYSQL
 - FIREBASE
 - TAIWINDCSS
-- ADOBE ILLUSTRATOR
 
 # GitHub Stats:
 ![Muhammad Jawad's GitHub stats](https://github-readme-stats.vercel.app/api?username=jawadkhan26661-hash&show_icons=true&theme=default)
